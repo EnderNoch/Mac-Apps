@@ -5,7 +5,7 @@ thing, looks like part of macOS 26/27, and takes from the system everything the 
 offers: language (43 of them, following the system like Apple's apps), light and dark appearance, accent color, the Liquid Glass slider and the icon
 style.
 
-*[Po polsku niżej.](#po-polsku)*
+*[Po polsku niżej.](#user-content-po-polsku)*
 
 | | App | What it does |
 | :---: | --- | --- |
