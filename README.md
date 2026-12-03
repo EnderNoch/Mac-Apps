@@ -36,6 +36,8 @@ redistributed or modified — see each app's LICENSE.
 
 ## Po polsku
 
+*[In English above.](#user-content-mac-apps)*
+
 Małe aplikacje na Maca od [EnderNoch](https://github.com/EnderNoch) (Atypical Maker). Każda robi
 jedną rzecz, wygląda jak część macOS 26/27 i bierze z systemu wszystko, co system już daje: język
 (43 języki, za systemem, jak w aplikacjach Apple), jasny i ciemny wygląd, kolor akcentu, suwak
