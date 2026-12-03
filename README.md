@@ -1,4 +1,4 @@
-# Atypical Maker Mac Apps
+# Mac Apps
 
 Small Mac apps by [EnderNoch](https://github.com/EnderNoch) (Atypical Maker). Each one does one
 thing, looks like part of macOS 26/27, and takes from the system everything the system already
